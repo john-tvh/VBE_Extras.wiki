@@ -1,5 +1,5 @@
-The latest version of VBE_Extras is 1.1.4.0 - click to download 
-[VBE_Extras_Setup.zip](https://github.com/john-tvh/VBE_Extras/files/9858465/VBE_Extras_Setup.zip)
+The latest version of VBE_Extras is 1.1.3.1 - click to download 
+[VBE_Extras_Setup.zip](https://github.com/john-tvh/VBE_Extras/files/9858805/VBE_Extras_Setup.zip)
 
 Download the current guide document
 [VBE_Extras - user guide.pdf](https://github.com/john-tvh/VBE_Extras/files/9858472/VBE_Extras.-.user.guide.pdf)
