@@ -6,6 +6,3 @@ Download the current guide document
 
 Download the current VBE_Extras Helper AddIn
 [VBE_Extras helper.zip](https://github.com/user-attachments/files/26668111/VBE_Extras.helper.zip)
-
-The next version of VBE_Extras is 1.7.3.3 - please do not download
-[VBE_Extras_Setup.zip](https://github.com/user-attachments/files/27604778/VBE_Extras_Setup.zip)
